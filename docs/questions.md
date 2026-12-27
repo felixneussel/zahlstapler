@@ -1,4 +1,4 @@
-# Fragenkatalog · Circa Impostor
+# Fragenkatalog · Ungefähr Sotunalsob-er
 
 **200 Einzelfragen: 120 persönlich, 80 Wissen.** Keine festen Paare. Dieser Katalog enthält Spoiler und gehört nicht zum Übergabeablauf des Spiels.
 

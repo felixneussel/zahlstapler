@@ -7,7 +7,7 @@ const cell = (value) => String(value).replaceAll("|", "\\|").replaceAll("\n", " 
 const personal = questions.filter((question) => question.kind === "personal");
 const facts = questions.filter((question) => question.kind === "fact");
 const lines = [
-  "# Fragenkatalog · Circa Impostor",
+  "# Fragenkatalog · Ungefähr Sotunalsob-er",
   "",
   `**${questions.length} Einzelfragen: ${personal.length} persönlich, ${facts.length} Wissen.** Keine festen Paare. Dieser Katalog enthält Spoiler und gehört nicht zum Übergabeablauf des Spiels.`,
   "",
