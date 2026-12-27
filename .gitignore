@@ -1,0 +1,24 @@
+# Lokale Konfiguration und Zugangsdaten gehören nicht ins öffentliche Repository.
+.env
+.env.*
+.aws/
+.ssh/
+.codex/
+.agents/
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+
+# Werkzeuge, Abhängigkeiten und lokale Ausgaben.
+.vscode/
+.idea/
+node_modules/
+__pycache__/
+*.pyc
+*.log
+coverage/
+.DS_Store
+Thumbs.db
