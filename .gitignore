@@ -12,6 +12,9 @@
 credentials.json
 secrets.json
 
+# Interne Entwicklungsnotizen bleiben ausschließlich auf diesem Rechner.
+/.local/
+
 # Werkzeuge, Abhängigkeiten und lokale Ausgaben.
 .vscode/
 .idea/
