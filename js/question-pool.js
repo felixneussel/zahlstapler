@@ -33,8 +33,8 @@ function maximumRounds(sorted, skipA = -1, skipB = -1) {
   return rounds;
 }
 
-// Auswahl und Historie bleiben unabhängig von der Oberfläche. Später lassen
-// sich einzelne usedIds laden/speichern. Beide Rollen verbrauchen jeweils eine ID.
+// Auswahl und Historie bleiben unabhängig von der Oberfläche. HistoryStore
+// speichert usedIds je Katalog. Beide Rollen verbrauchen jeweils eine ID.
 export class QuestionPool {
   constructor(questions, usedIds = [], random = Math.random) {
     const ids = new Set();

@@ -1,9 +1,11 @@
 // Redaktionell geprüfte Quellen. Keine Netzwerkabfragen während des Spiels.
 // Zeitabhängige Werte nur nach einer erneuten Prüfung ändern.
+import { newSources } from "./new-sources.js";
 const checkedAt = "2026-12-27";
 function s(title, url, note = "") { return { title, url, checkedAt, note }; }
 
 export const sources = {
+  ...newSources,
   "nasa-planets": s("NASA · Planetary Fact Sheet", "https://nssdc.gsfc.nasa.gov/planetary/factsheet/", "Tabellenstand 13.11.2026. Durchmesser am Äquator; Zeiten in Erdtagen bzw. Erdstunden."),
   "nasa-moon": s("NASA · Moon Fact Sheet", "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"),
   "box-office": s("Box Office Mojo · Worldwide Lifetime Grosses", "https://www.boxofficemojo.com/chart/ww_top_lifetime_gross/", "Datenabruf 27.12.2026. Weltweite Kinoeinnahmen einschließlich Wiederaufführungen, nominal, ohne Inflationsbereinigung. Anzeige in Millionen US-Dollar, auf zwei Nachkommastellen gerundet."),

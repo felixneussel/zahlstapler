@@ -1,14 +1,39 @@
-import { questions } from "./questions.js";
+import { catalogs, DEFAULT_CATALOG_ID } from "./catalogs.js";
 import { QuestionPool } from "./question-pool.js";
 import { Game } from "./game.js";
 import { sources } from "./sources.js";
+import { HistoryStore, browserStorage } from "./history.js";
 
-const pool = new QuestionPool(questions);
+const history = new HistoryStore(browserStorage(), `zahl.stapler.history.v1:${new URL("../", import.meta.url).pathname}`,
+  catalogs.map((catalog) => catalog.id), DEFAULT_CATALOG_ID);
+let activeCatalog = catalogs.find((catalog) => catalog.id === history.selectedCatalog);
+let pool = new QuestionPool(activeCatalog.questions, history.getUsed(activeCatalog.id));
 const game = new Game(pool);
 const app = document.querySelector("#app");
 const numberFormat = new Intl.NumberFormat("de-DE", { maximumSignificantDigits: 15 });
 const solutionFormat = new Intl.NumberFormat("de-DE", { maximumFractionDigits: 3 });
 const moneyFormat = new Intl.NumberFormat("de-DE", { maximumFractionDigits: 2 });
+
+function refreshPool() {
+  history.refresh();
+  for (const id of history.getUsed(activeCatalog.id)) pool.usedIds.add(id);
+}
+
+function startRound() {
+  refreshPool();
+  game.startRound();
+  if (game.round) history.markUsed(activeCatalog.id, [game.round.pair.normal.id, game.round.pair.impostor.id]);
+  render();
+}
+
+function resetHistory(startImmediately = false) {
+  confirmAction("Fragen dieses Katalogs erneut freigeben?", "Nur der Verlauf des ausgewählten Katalogs wird gelöscht. Bekannte Fragen können danach wieder erscheinen. Andere Kataloge bleiben unverändert.", "Verlauf zurücksetzen", () => {
+    history.reset(activeCatalog.id);
+    pool.reset();
+    if (startImmediately) startRound();
+    else render();
+  });
+}
 
 // Nur feste Templates verwenden innerHTML. Namen, Fragen und Antworten werden
 // ausschließlich als Text eingefügt, damit auch eingegebene HTML-Zeichen sicher sind.
@@ -40,6 +65,13 @@ function renderSetup() {
       <h1>Alle schätzen.<br>Eine Frage tanzt<br><span class="accent">aus der Reihe.</span></h1>
       <p class="lede">Findet heraus, wer die andere Frage bekommen hat.</p>
     </section>
+    <section class="card catalog-card" aria-labelledby="catalog-title">
+      <h2 id="catalog-title">Welche Fragen spielt ihr?</h2>
+      <label for="catalog">Fragenkatalog</label><select id="catalog" aria-describedby="catalog-description"></select>
+      <p id="catalog-description" class="hint"></p>
+      <p id="catalog-count" class="hint"></p>
+      <button id="reset-history" class="text-button">Verlauf dieses Katalogs zurücksetzen</button>
+    </section>
     <section class="card" aria-labelledby="group-title">
       <div class="section-heading"><h2 id="group-title">Wer spielt mit?</h2><span id="player-count" class="count"></span></div>
       <form id="name-form" novalidate>
@@ -57,7 +89,29 @@ function renderSetup() {
       <li><span>02</span>Frage und Antworten vergleichen. Wer passt nicht dazu?</li>
       <li><span>03</span>Diskutieren und anschließend den Impostor aufdecken.</li></ol>
     </section>
-    <p class="session-note">${questions.length} Fragen: persönlich und zum Wissen. Jede Runde kombiniert zwei passende Fragen neu. Beide bleiben bis zum Neuladen gesperrt.</p>`;
+    <p class="session-note">Zwei Kataloge mit je 200 Fragen. Verbrauchte Fragen werden in diesem Browser auch nach dem Schließen gemerkt. Katalog 2 enthält ausschließlich neue Fragen.</p>`;
+  const select = app.querySelector("#catalog");
+  for (const catalog of catalogs) {
+    const option = document.createElement("option");
+    option.value = catalog.id;
+    option.textContent = catalog.title;
+    option.selected = catalog.id === activeCatalog.id;
+    select.append(option);
+  }
+  setText("#catalog-description", activeCatalog.description);
+  setText("#catalog-count", `${pool.remaining} von ${activeCatalog.questions.length} Fragen unverbraucht · ${pool.remainingRounds} Runden möglich`);
+  app.querySelector("#reset-history").disabled = pool.usedIds.size === 0;
+  on("#reset-history", "click", () => resetHistory());
+  on("#catalog", "change", (event) => {
+    const pendingName = app.querySelector("#player-name").value;
+    history.select(event.target.value);
+    activeCatalog = catalogs.find((catalog) => catalog.id === event.target.value);
+    pool = new QuestionPool(activeCatalog.questions, history.getUsed(activeCatalog.id));
+    game.pool = pool;
+    render();
+    app.querySelector("#player-name").value = pendingName;
+    app.querySelector("#catalog").focus();
+  });
   setText("#player-count", String(game.players.length));
   const list = app.querySelector("#players");
   game.players.forEach((name, index) => {
@@ -80,7 +134,7 @@ function renderSetup() {
   const missing = Math.max(0, 3 - game.players.length);
   setText("#minimum", missing ? `Noch ${missing} ${missing === 1 ? "Person" : "Personen"} hinzufügen, dann geht’s los.` : "Eure Runde ist bereit. Alle spielen auf diesem Handy.");
   app.querySelector("#start").disabled = missing > 0;
-  setText("#pool-count", `${pool.remaining} von ${questions.length} Fragen unverbraucht · ${pool.remainingRounds} Runden möglich`);
+  setText("#pool-count", `${pool.remaining} von ${activeCatalog.questions.length} Fragen unverbraucht · ${pool.remainingRounds} Runden möglich`);
   on("#name-form", "submit", (event) => {
     event.preventDefault();
     try {
@@ -96,8 +150,7 @@ function renderSetup() {
       showError("Füge den eingegebenen Namen zuerst mit + hinzu oder leere das Feld.");
       return;
     }
-    game.startRound();
-    render();
+    startRound();
   });
 }
 
@@ -186,7 +239,7 @@ function renderResults() {
   } else {
     app.querySelector("#result-action").innerHTML = `<div class="reveal-card"><p class="eyebrow">DER IMPOSTOR WAR</p><h2 id="impostor-name"></h2><p class="hint">Die andere Frage lautete:</p><p id="impostor-question"></p></div>
       <button id="next" class="primary wide">Nächste Runde <span aria-hidden="true">→</span></button>
-      <button id="setup" class="secondary wide">Spieler ändern</button><p id="pool-count" class="pool-count"></p><section id="solutions" class="solutions" aria-label="Lösungen der Wissensfragen"></section>`;
+      <button id="setup" class="secondary wide">Gruppe oder Katalog ändern</button><p id="pool-count" class="pool-count"></p><section id="solutions" class="solutions" aria-label="Lösungen der Wissensfragen"></section>`;
     setText("#impostor-name", game.players[game.round.impostor]);
     setText("#impostor-question", game.round.pair.impostorQuestion);
     setText("#pool-count", `${pool.remaining} unverbrauchte Fragen · ${pool.remainingRounds} Runden möglich`);
@@ -194,22 +247,18 @@ function renderResults() {
       appendSolution(game.round.pair.normal, "Lösung der eigentlichen Frage");
       appendSolution(game.round.pair.impostor, "Lösung der anderen Frage");
     }
-    on("#next", "click", () => { game.startRound(); render(); });
+    on("#next", "click", startRound);
     on("#setup", "click", () => { game.goToSetup(); render(); });
   }
 }
 
 function renderExhausted() {
-  app.innerHTML = `<section class="card secret-card"><div class="symbol" aria-hidden="true">✓</div><p class="eyebrow">PAUSE FÜR DEN FRAGENPOOL</p><h1>Keine passende<br>Kombination mehr.</h1><p id="exhausted-message" class="lede"></p><button id="reset" class="primary wide">Fragenpool zurücksetzen</button><button id="setup" class="secondary wide">Zurück zur Spielerrunde</button><p class="hint">Nach dem Zurücksetzen können bekannte Fragen erneut erscheinen.</p></section>`;
+  app.innerHTML = `<section class="card secret-card"><div class="symbol" aria-hidden="true">✓</div><p class="eyebrow">PAUSE FÜR DEN FRAGENPOOL</p><h1>Keine passende<br>Kombination mehr.</h1><p id="exhausted-message" class="lede"></p><button id="reset" class="primary wide">Verlauf dieses Katalogs zurücksetzen</button><button id="setup" class="secondary wide">Anderen Katalog wählen</button><p class="hint">Nach dem Zurücksetzen können bekannte Fragen erneut erscheinen.</p></section>`;
   setText("#exhausted-message", pool.remaining
     ? `${pool.remaining} Fragen sind noch unbenutzt, passen aber nicht mehr zusammen. Es wird nichts automatisch wiederholt.`
-    : "Alle Fragen wurden in dieser Sitzung bereits verwendet. Es wird nichts automatisch wiederholt.");
+    : "Alle Fragen dieses Katalogs wurden bereits verwendet. Wählt einen anderen Katalog oder setzt den Verlauf bewusst zurück.");
   on("#reset", "click", () => {
-    confirmAction("Fragen erneut freigeben?", "Die Liste der verbrauchten Fragen wird geleert. Eure Namen bleiben erhalten. Die nächste Runde kann bekannte Fragen enthalten.", "Zurücksetzen & starten", () => {
-      pool.reset();
-      game.startRound();
-      render();
-    });
+    resetHistory(true);
   });
   on("#setup", "click", () => { game.goToSetup(); render(); });
 }
@@ -259,11 +308,15 @@ function confirmAction(title, message, actionLabel, action) {
 }
 
 function render() {
+  if (["setup", "reveal", "exhausted"].includes(game.phase)) refreshPool();
   if (game.phase === "setup") renderSetup();
   else if (game.phase === "handoff") renderHandoff();
   else if (game.phase === "question") renderQuestion();
   else if (["discussion", "reveal"].includes(game.phase)) renderResults();
   else renderExhausted();
+  const storageNotice = document.querySelector("#storage-notice");
+  storageNotice.textContent = history.warning;
+  storageNotice.hidden = !history.warning;
   // Neue Ansicht wird angesagt, die Tastatur geht auf dem Übergabeschirm zu.
   app.focus({ preventScroll: true });
   window.scrollTo(0, 0);

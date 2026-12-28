@@ -1,12 +1,16 @@
-# Fragenkatalog · Ungefähr Sotunalsob-er
+# Fragenkataloge · zahl.stapler
 
-**200 Einzelfragen: 120 persönlich, 80 Wissen.** Keine festen Paare. Dieser Katalog enthält Spoiler und gehört nicht zum Übergabeablauf des Spiels.
+**400 unterschiedliche Einzelfragen in zwei getrennt spielbaren Katalogen.** Keine festen Paare. Diese Übersicht enthält Spoiler und gehört nicht zum Übergabeablauf des Spiels.
 
-Automatisch aus den App-Daten erzeugt mit `node scripts/question-catalog.mjs`. Redaktionelle Quellenprüfung: 27.12.2026. Die App ruft diese Quellen beim Spielen nicht automatisch ab.
+Automatisch aus den App-Daten erzeugt mit `node scripts/question-catalog.mjs`. Quellenprüfungen stehen bei den jeweiligen Quellen. Die App ruft diese beim Spielen nicht automatisch ab.
 
-## Persönliche Fragen
+## Katalog 1 · Die bisherigen Fragen
 
-Die Orientierungswerte dienen ausschließlich der Paarbildung. Sie sind weder richtige Antworten noch gemessene Bevölkerungsdurchschnitte. Individuelle Antworten können stark abweichen.
+120 persönliche Fragen und 80 Wissensfragen aus der ersten Version. Katalogkennung: `original`.
+
+### Persönliche Fragen (120)
+
+Orientierungswerte dienen ausschließlich der Paarbildung. Sie sind weder richtige Antworten noch gemessene Bevölkerungsdurchschnitte. Individuelle Antworten können stark abweichen.
 
 | ID | Frage | Orientierung für die Paarbildung |
 | --- | --- | --- |
@@ -131,9 +135,9 @@ Die Orientierungswerte dienen ausschließlich der Paarbildung. Sie sind weder ri
 | personal-0119 | Wie viele Minuten dauern die letzten zehn Wege, die du zu Fuß gemacht hast, ungefähr zusammen? | 150 Minuten |
 | personal-0120 | Wie viele Seiten hat das längste Buch, das du vollständig gelesen hast, ungefähr? | 700 Seiten |
 
-## Wissensfragen
+### Wissensfragen (80)
 
-Antworten gelten in der Einheit und für die Bezugsgröße der Frage. Biologische Werte und viele Messwerte sind Näherungen. Zeitabhängige Angaben sind auf den ausdrücklich genannten Datenstand festgelegt. Die App zeigt Lösungen und Quellen erst nach der Impostor-Auflösung.
+Antworten gelten in der Einheit und für die Bezugsgröße der Frage. Biologische Werte und viele Messwerte sind Näherungen. Zeitabhängige Angaben gelten für den genannten Datenstand. Lösungen und Quellen erscheinen erst nach der Impostor-Auflösung.
 
 | ID | Frage | Geprüfte Antwort | Quelle | Erläuterung |
 | --- | --- | --- | --- | --- |
@@ -218,8 +222,288 @@ Antworten gelten in der Einheit und für die Bezugsgröße der Frage. Biologisch
 | fact-0079 | Wie viele chemische Elemente sind im Periodensystem offiziell benannt, Stand Dezember 2026? | 118 Elemente | [American Chemical Society · Periodic Table](https://www.acs.org/explore/periodictable.html) |  |
 | fact-0080 | Wie viele Meter beträgt die Spannweite der Solarpaneele der Internationalen Raumstation ungefähr, laut NASA? | 109 Meter | [NASA · Space Station Facts and Figures](https://www.nasa.gov/international-space-station/space-station-facts-and-figures/) |  |
 
+## Katalog 2 · Frische Fragen
+
+100 neue persönliche Fragen und 100 neue Wissensfragen. Keine Fragen aus Katalog 1. Katalogkennung: `fresh-2026-12`.
+
+### Persönliche Fragen (100)
+
+Orientierungswerte dienen ausschließlich der Paarbildung. Sie sind weder richtige Antworten noch gemessene Bevölkerungsdurchschnitte. Individuelle Antworten können stark abweichen.
+
+| ID | Frage | Orientierung für die Paarbildung |
+| --- | --- | --- |
+| fresh-personal-001 | Wie viele verschiedene Weckzeiten sind gerade auf deinem Handy eingestellt? | 4 Weckzeiten |
+| fresh-personal-002 | Wie oft drückst du an einem typischen Morgen die Schlummertaste? | 2 Mal |
+| fresh-personal-003 | Wie viele Magnete hängen ungefähr an deinem Kühlschrank? | 5 Magnete |
+| fresh-personal-004 | Wie viele Kerzen hast du ungefähr zu Hause, einschließlich unbenutzter? | 10 Kerzen |
+| fresh-personal-005 | Wie viele gerahmte Bilder oder Fotos hängen bei dir an den Wänden? | 8 Bilder |
+| fresh-personal-006 | Wie viele Ladekabel besitzt du ungefähr insgesamt? | 10 Kabel |
+| fresh-personal-007 | Wie viele wiederverwendbare Einkaufstaschen liegen bei dir zu Hause? | 8 Taschen |
+| fresh-personal-008 | Wie viele Bälle besitzt du, von Tennisbällen bis Fußbällen zusammengezählt? | 6 Bälle |
+| fresh-personal-009 | Wie viele einzelne Socken warten bei dir ungefähr auf ihr verschwundenes Gegenstück? | 4 Socken |
+| fresh-personal-010 | Wie viele schreibfähige Kugelschreiber würdest du bei dir zu Hause finden? | 15 Kugelschreiber |
+| fresh-personal-011 | Wie viele verschließbare Vorratsdosen stehen ungefähr in deiner Küche? | 12 Dosen |
+| fresh-personal-012 | Wie viele Kochlöffel besitzt du? | 4 Kochlöffel |
+| fresh-personal-013 | Wie viele Bratpfannen hast du zu Hause? | 3 Pfannen |
+| fresh-personal-014 | Wie viele Handtücher besitzt dein Haushalt ungefähr? | 15 Handtücher |
+| fresh-personal-015 | Wie viele leere Schraubgläser hebst du ungefähr für später auf? | 8 Gläser |
+| fresh-personal-016 | Wie viele Spielecontroller befinden sich ungefähr in deinem Haushalt? | 3 Controller |
+| fresh-personal-017 | Wie viele Ersatzbatterien liegen ungefähr bei dir herum? | 8 Batterien |
+| fresh-personal-018 | Wie viele Puzzles hast du in den letzten zwölf Monaten fertiggelegt? | 2 Puzzles |
+| fresh-personal-019 | Wie viele einzelne Fensterscheiben müsstest du in deiner Wohnung putzen? | 15 Scheiben |
+| fresh-personal-020 | Wie viele Leuchtmittel sind ungefähr in deiner Wohnung eingebaut? | 20 Leuchtmittel |
+| fresh-personal-021 | Wie viele Stockwerke musst du von der Haustür bis zu deiner Wohnung hinauf? | 2 Stockwerke |
+| fresh-personal-022 | Wie viele Rollen Klebeband würdest du bei dir finden? | 5 Rollen |
+| fresh-personal-023 | Wie viele Webseiten hast du ungefähr als Lesezeichen gespeichert? | 50 Lesezeichen |
+| fresh-personal-024 | Wie viele Podcasts hast du ungefähr abonniert? | 8 Podcasts |
+| fresh-personal-025 | Wie viele Rezepte hast du ungefähr gespeichert oder ausgeschnitten, die du noch nie ausprobiert hast? | 30 Rezepte |
+| fresh-personal-026 | Wie viele Positionen stehen bei einem gewöhnlichen Wocheneinkauf auf deiner Einkaufsliste? | 18 Positionen |
+| fresh-personal-027 | Wie viele Kunden- und Bonuskarten besitzt du, digitale eingeschlossen? | 7 Karten |
+| fresh-personal-028 | Wie viele Münzen liegen gerade ungefähr in deinem Geldbeutel? | 10 Münzen |
+| fresh-personal-029 | Wie viele Mützen, Hüte und Kappen besitzt du zusammen? | 6 Kopfbedeckungen |
+| fresh-personal-030 | Wie viele Regenschirme besitzt dein Haushalt? | 3 Regenschirme |
+| fresh-personal-031 | Wie viele Sekunden brauchst du ungefähr, um einen Papierflieger zu falten? | 60 Sekunden |
+| fresh-personal-032 | Wie viele Sekunden brauchst du ungefähr, um beide Schuhe zuzubinden? | 20 Sekunden |
+| fresh-personal-033 | Wie viele Stunden würdest du ungefähr für ein Puzzle mit 500 Teilen brauchen? | 5 Stunden |
+| fresh-personal-034 | Wie viele Sekunden brauchst du ungefähr, um dein Fahrrad abzuschließen? | 20 Sekunden |
+| fresh-personal-035 | Wie viele Minuten sollte eine Playlist zum Einschlafen für dich ungefähr dauern? | 30 Minuten |
+| fresh-personal-036 | Wie viele Minuten darf eine Brettspielerklärung höchstens dauern, bevor du ungeduldig wirst? | 15 Minuten |
+| fresh-personal-037 | Wie viele Sekunden würdest du benötigen, um dir eine zufällige zehnstellige Zahl einzuprägen? | 40 Sekunden |
+| fresh-personal-038 | Wie viele Minuten würdest du nach Anleitung für deinen ersten gelösten Zauberwürfel brauchen? | 60 Minuten |
+| fresh-personal-039 | Wie viele Minuten brauchst du ungefähr, um ein neues Handy mit deinen wichtigsten Einstellungen einzurichten? | 45 Minuten |
+| fresh-personal-040 | Wie viele Minuten lässt du deinen Lieblingstee normalerweise ziehen? | 4 Minuten |
+| fresh-personal-041 | Wie viele Minuten würdest du bei leichtem Regen freiwillig spazieren gehen? | 20 Minuten |
+| fresh-personal-042 | Wie viele Grad Celsius müsste es draußen mindestens haben, damit du ohne Jacke losgehst? | 18 Grad Celsius |
+| fresh-personal-043 | Wie viele Grad Celsius wären für dich die ideale Außentemperatur für einen Urlaubstag? | 25 Grad Celsius |
+| fresh-personal-044 | Wie viele Grad Celsius wären für dich die ideale Temperatur im Schlafzimmer? | 18 Grad Celsius |
+| fresh-personal-045 | Wie viele Minuten würdest du für das Lernen eines einfachen Kartentricks aufbringen? | 25 Minuten |
+| fresh-personal-046 | Wie viele Stunden hält dein Handy mit deiner üblichen Nutzung ungefähr durch, bevor du laden musst? | 20 Stunden |
+| fresh-personal-047 | Nach wie vielen Sekunden überspringst du normalerweise ein Serienintro, wenn du es schon kennst? | 5 Sekunden |
+| fresh-personal-048 | Wie viele Minuten suchst du an einem typischen Filmabend nach einem passenden Streamingfilm? | 20 Minuten |
+| fresh-personal-049 | Wie viele Minuten brauchst du für einen persönlichen Text auf einer Geburtstagskarte? | 10 Minuten |
+| fresh-personal-050 | Wie viele Minuten würdest du deiner Gruppe für einen selbst ausgedachten Escape Room geben? | 60 Minuten |
+| fresh-personal-051 | Wie viele Minuten würdest du ungefähr brauchen, um 20 Wasserballons zu füllen und zuzuknoten? | 15 Minuten |
+| fresh-personal-052 | Wie viele Versuche würdest du brauchen, um nach Anleitung einen Origami-Kranich ordentlich zu falten? | 4 Versuche |
+| fresh-personal-053 | Wie viele Fangbewegungen würdest du beim Jonglieren mit drei Bällen ungefähr hintereinander schaffen? | 8 Fangbewegungen |
+| fresh-personal-054 | Wie viele Namen neuer Bekanntschaften könntest du dir in fünf Minuten ungefähr merken? | 8 Namen |
+| fresh-personal-055 | Wie viele Straßennamen aus deinem Wohnort könntest du spontan aufzählen? | 20 Straßennamen |
+| fresh-personal-056 | In wie vielen Sprachen kannst du jemanden begrüßen? | 6 Sprachen |
+| fresh-personal-057 | Wie viele Nationalflaggen würdest du deiner Einschätzung nach richtig einem Land zuordnen? | 35 Flaggen |
+| fresh-personal-058 | Wie viele verschiedene Tiere könntest du so zeichnen, dass andere sie erkennen? | 12 Tiere |
+| fresh-personal-059 | Wie viele Lieder könntest du deiner Einschätzung nach erkennbar vorsummen? | 25 Lieder |
+| fresh-personal-060 | Wie viele Sekunden würdest du einen Keks in Tee oder Kaffee eintauchen? | 3 Sekunden |
+| fresh-personal-061 | Welche Zahl zwischen 1 und 100 würdest du als deine persönliche Glückszahl wählen? | 13 Anzahl |
+| fresh-personal-062 | Auf wie viel Prozent stellst du die Bildschirmhelligkeit deines Handys drinnen ungefähr ein? | 50 Prozent |
+| fresh-personal-063 | Um wie viel Uhr würdest du ohne Termine und ohne Wecker am liebsten aufstehen? Antworte als Stunde von 0 bis 24, zum Beispiel 9,5 für 9:30 Uhr. | 9 Uhr |
+| fresh-personal-064 | Wie viele Minuten pro Woche möchtest du höchstens für Pflanzenpflege aufwenden? | 20 Minuten |
+| fresh-personal-065 | Wie viele Postkarten hast du in den letzten zwölf Monaten ungefähr bekommen? | 3 Postkarten |
+| fresh-personal-066 | Wie viele feste Termine stehen für die nächsten sieben Tage ungefähr in deinem Kalender? | 8 Termine |
+| fresh-personal-067 | Wie viele Jahre würdest du gerne einmal in einem anderen Land leben? | 2 Jahre |
+| fresh-personal-068 | Wie viele Meter würdest du volle Einkaufstaschen höchstens vom Parkplatz bis nach Hause tragen wollen? | 150 Meter |
+| fresh-personal-069 | Wie viele Kilometer war dein bisher größter unfreiwilliger Umweg ungefähr lang? | 30 Kilometer |
+| fresh-personal-070 | Wie viele Papierhüte würdest du ungefähr aus einer gewöhnlichen Tageszeitung basteln können? Schätze nach deiner eigenen Faltmethode. | 8 Papierhüte |
+| fresh-personal-071 | Wie viele Euro würdest du höchstens für einen einfachen Haarschnitt ausgeben? | 35 Euro |
+| fresh-personal-072 | Wie viele Euro würdest du höchstens für eine Runde Minigolf bezahlen? | 12 Euro |
+| fresh-personal-073 | Wie viele Euro wäre dir die Teilnahme an einem guten Escape Room pro Person wert? | 30 Euro |
+| fresh-personal-074 | Wie viele Euro würdest du höchstens für einen Tag in einem Freizeitpark bezahlen? | 60 Euro |
+| fresh-personal-075 | Wie viele Euro wäre dir eine kurze Fährfahrt mit besonders schöner Aussicht wert? | 15 Euro |
+| fresh-personal-076 | Wie viele Euro würdest du bezahlen, damit es bei deiner nächsten Gartenfeier garantiert trocken bleibt? | 30 Euro |
+| fresh-personal-077 | Wie viele Euro würdest du höchstens für einen dreistündigen Kochkurs ausgeben? | 80 Euro |
+| fresh-personal-078 | Wie viele Euro würdest du zusätzlich für eine persönliche Gravur auf einem Geschenk bezahlen? | 12 Euro |
+| fresh-personal-079 | Wie viele Euro würdest du höchstens für die Reparatur deiner Lieblingsjeans ausgeben? | 25 Euro |
+| fresh-personal-080 | Wie viele Euro wäre dir Hilfe beim Tragen aller Möbel bei einem Umzug wert? | 200 Euro |
+| fresh-personal-081 | Wie viele Euro ist der aktuelle Inhalt deines Kühlschranks deiner Schätzung nach wert? | 70 Euro |
+| fresh-personal-082 | Wie viele Stücke Würfelzucker würdest du in eine große Tasse Tee geben? | 2 Stücke |
+| fresh-personal-083 | Wie viele Milliliter Soße gehören für dich ungefähr auf eine Portion Pommes? | 50 Milliliter |
+| fresh-personal-084 | Wie viele Gramm Schokolade würdest du dir bei großem Appetit als Portion nehmen? | 50 Gramm |
+| fresh-personal-085 | Wie viele Milliliter Suppe passen ungefähr in deinen meistgenutzten tiefen Teller? | 350 Milliliter |
+| fresh-personal-086 | Wie viele Zentimeter hoch ist deine größte Zimmerpflanze ungefähr, von der Topfunterkante bis zum höchsten Blatt? Falls du keine hast: 0. | 100 Zentimeter |
+| fresh-personal-087 | Wie viele Zentimeter breit ist dein Schreibtisch ungefähr? | 120 Zentimeter |
+| fresh-personal-088 | Wie viele Zentimeter liegen ungefähr zwischen deinem üblichen Sitzplatz auf dem Sofa und dem Fernseher? | 250 Zentimeter |
+| fresh-personal-089 | Wie viele Zentimeter lang ist die Klinge deines größten Küchenmessers ungefähr? | 20 Zentimeter |
+| fresh-personal-090 | Wie viele Liter Fassungsvermögen hat dein Wäschekorb deiner Schätzung nach? | 50 Liter |
+| fresh-personal-091 | Wie viele Liter sollte ein Aquarium haben, das du dir gerne ins Wohnzimmer stellen würdest? | 120 Liter |
+| fresh-personal-092 | Wie viele Kilogramm wiegt dein voll gepackter Urlaubskoffer normalerweise ungefähr, ohne Handgepäck? | 18 Kilogramm |
+| fresh-personal-093 | Wie viele Sekunden dauert es bei dir ungefähr, bis morgens warmes Wasser aus dem Hahn kommt? | 25 Sekunden |
+| fresh-personal-094 | Wie viele mittelgroße Kartoffeln würdest du für Kartoffelsalat für vier Personen verwenden? | 10 Kartoffeln |
+| fresh-personal-095 | Wie viele Esslöffel Haferflocken gehören für dich ungefähr in eine Frühstücksschüssel? | 6 Esslöffel |
+| fresh-personal-096 | Wie viele Quadratmeter groß wäre dein persönlicher Wunschgarten? | 300 Quadratmeter |
+| fresh-personal-097 | Wie viele Quadratmeter hat der größte Raum deiner Wohnung ungefähr? | 25 Quadratmeter |
+| fresh-personal-098 | Wie viele Liter Restmüll entstehen bei dir persönlich in einer normalen Woche ungefähr? | 15 Liter |
+| fresh-personal-099 | Wie viele Kilogramm wiegt dein größter einzelner Wocheneinkauf ungefähr? | 12 Kilogramm |
+| fresh-personal-100 | Wie viele Liter Getränke würdest du für einen dreistündigen Spieleabend mit vier Personen bereitstellen? | 5 Liter |
+
+### Wissensfragen (100)
+
+Antworten gelten in der Einheit und für die Bezugsgröße der Frage. Biologische Werte und viele Messwerte sind Näherungen. Zeitabhängige Angaben gelten für den genannten Datenstand. Lösungen und Quellen erscheinen erst nach der Impostor-Auflösung.
+
+| ID | Frage | Geprüfte Antwort | Quelle | Erläuterung |
+| --- | --- | --- | --- | --- |
+| fresh-fact-001 | Wie viele Kilometer beträgt der Durchmesser des Merkur am Äquator ungefähr? | 4.879 Kilometer | [NASA · Planetary Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/) |  |
+| fresh-fact-002 | Wie viele Kilometer beträgt der Durchmesser der Venus am Äquator ungefähr? | 12.104 Kilometer | [NASA · Planetary Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/) |  |
+| fresh-fact-003 | Wie viele Kilometer beträgt der Durchmesser des Erdmonds am Äquator ungefähr? | 3.475 Kilometer | [NASA · Planetary Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/) |  |
+| fresh-fact-004 | Wie viele Kilometer beträgt der Durchmesser des Zwergplaneten Pluto am Äquator ungefähr? | 2.376 Kilometer | [NASA · Planetary Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/) |  |
+| fresh-fact-005 | Wie viele Erdstunden dauert ein Sonnentag auf dem Mars ungefähr? | 24,7 Erdstunden | [NASA · Planetary Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/) | Sonnentag: Zeit von einem Mittag zum nächsten, nicht die Rotationsperiode relativ zu den Sternen. |
+| fresh-fact-006 | Wie viele Tausend Kilometer beträgt der Radius der Sonne ungefähr? | 695,7 Tausend Kilometer | [NASA · Sun Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html) | 695.700 Kilometer; gefragt ist der Radius, nicht der Durchmesser. |
+| fresh-fact-007 | Wie viele Kelvin beträgt die effektive Oberflächentemperatur der Sonne ungefähr? | 5.772 Kelvin | [NASA · Sun Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html) |  |
+| fresh-fact-008 | Wie viele Millionen Kilometer beträgt der mittlere Abstand zwischen Erde und Sonne ungefähr? | 149,6 Millionen Kilometer | [NASA · Sun Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html) |  |
+| fresh-fact-009 | Wie viele Tage liegen im Mittel zwischen zwei Vollmonden? | 29,53 Tage | [NASA · Moon Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html) | Synodischer Monat; einzelne Abstände weichen davon ab. |
+| fresh-fact-010 | Wie viele Erdjahre braucht Neptun ungefähr für einen Umlauf um die Sonne? | 165 Erdjahre | [NASA · Neptune Facts](https://science.nasa.gov/neptune/neptune-facts/) |  |
+| fresh-fact-011 | Wie viele Minuten braucht Sonnenlicht ungefähr von der Sonne zur Erde, auf ganze Minuten gerundet? | 8 Minuten | [NASA · Cosmic Distances](https://science.nasa.gov/solar-system/cosmic-distances/) | Bei mittlerem Abstand etwa 8 Minuten 19 Sekunden; auf ganze Minuten gerundet acht. |
+| fresh-fact-012 | Wie viele Prozent der Erdoberfläche sind ungefähr von Wasser bedeckt? | 71 Prozent | [NASA · Earth Facts](https://science.nasa.gov/earth/facts/) |  |
+| fresh-fact-013 | Wie viele Meter hoch ist der Kilimandscharo ungefähr? | 5.895 Meter | [WorldAtlas · The Seven Summits](https://www.worldatlas.com/articles/the-seven-summits.html) |  |
+| fresh-fact-014 | Wie viele Meter hoch ist der Aconcagua ungefähr? | 6.961 Meter | [WorldAtlas · The Seven Summits](https://www.worldatlas.com/articles/the-seven-summits.html) |  |
+| fresh-fact-015 | Wie viele Meter hoch ist der Elbrus ungefähr? | 5.642 Meter | [WorldAtlas · The Seven Summits](https://www.worldatlas.com/articles/the-seven-summits.html) |  |
+| fresh-fact-016 | Wie viele Tausend Quadratkilometer umfasst der Great Barrier Reef Marine Park ungefähr? | 344,4 Tausend Quadratkilometer | [Great Barrier Reef Marine Park Authority · Service Charter](https://elibrary.gbrmpa.gov.au/jspui/retrieve/a6ff5186-0dbf-4109-86e8-ccc39d09ea8d/Service-Charter-2020-2024.pdf) | 344.400 Quadratkilometer; gemeint ist der Marine Park. |
+| fresh-fact-017 | Wie viele Meter beträgt die mittlere Tiefe der Weltmeere ungefähr, nach der von NOAA genannten Berechnung von 2010? | 3.682 Meter | [NOAA · How deep is the ocean?](https://oceanservice.noaa.gov/facts/oceandepth.html) | Globaler Mittelwert, nicht die tiefste Stelle. |
+| fresh-fact-018 | Wie viele Millionen Quadratkilometer umfasst die Sahara ungefähr? | 9,2 Millionen Quadratkilometer | [Princeton University Press · The Sahara: An Introduction](https://pup-assets.s3.amazonaws.com/public/onix/images/9780691228891/9780691201627.pdf) | Grobe Flächenangabe; Wüstengrenzen sind nicht überall scharf definiert. |
+| fresh-fact-019 | Wie viele Tausend Quadratkilometer beträgt die Gesamtfläche Grönlands laut Nordischem Ministerrat ungefähr? | 2.166,086 Tausend Quadratkilometer | [Nordischer Ministerrat · Facts about Greenland](https://www.norden.org/en/information/facts-about-greenland) | 2.166.086 Quadratkilometer einschließlich eisbedeckter Flächen. |
+| fresh-fact-020 | Über wie viele Kilometer entlang der Küste erstreckt sich der Great Barrier Reef Marine Park ungefähr? | 2.300 Kilometer | [Great Barrier Reef Marine Park Authority · Service Charter](https://elibrary.gbrmpa.gov.au/jspui/retrieve/a6ff5186-0dbf-4109-86e8-ccc39d09ea8d/Service-Charter-2020-2024.pdf) |  |
+| fresh-fact-021 | Wie viele Kilometer des Colorado River liegen ungefähr innerhalb des Grand-Canyon-Nationalparks, laut National Park Service? | 447 Kilometer | [National Park Service · Grand Canyon Statistics](https://www.nps.gov/grca/learn/management/statistics.htm) | Der NPS nennt 278 Flussmeilen beziehungsweise gerundet 447 Kilometer. |
+| fresh-fact-022 | Wie viele Meter breit sind die kanadischen Horseshoe Falls an den Niagarafällen ungefähr, laut Niagara Parks? | 670 Meter | [Niagara Parks · Study Guide 2026–27](https://www.niagaraparks.com/wp-content/uploads/2026/11/2026-27_NP_Study-Guide_EN_Digital.pdf) |  |
+| fresh-fact-023 | Wie viele Meter tief ist der Tanganjikasee maximal ungefähr, nach der gerundeten Angabe der FAO? | 1.470 Meter | [FAO · Lake Tanganyika Research](https://www.fao.org/fishery/static/LTR/GEN.HTM) |  |
+| fresh-fact-024 | Wie viele Meter hoch ist der Fuji ungefähr? | 3.776 Meter | [Japan National Tourism Organization · Mount Fuji](https://www.japan.travel/en/fuji-guide/mt-fuji-more-than-a-mountain/) |  |
+| fresh-fact-025 | Wie viele Meter hoch ist der Berliner Fernsehturm einschließlich Antenne? | 368 Meter | [Berlin.de · Berliner Fernsehturm](https://www.berlin.de/ost-west-ost-kulturbahnhoefe/history-walk/artikel.1558558.php) |  |
+| fresh-fact-026 | Wie viele Meter hoch ist der Tokyo Skytree? | 634 Meter | [Tokyo Skytree · Specifications](https://www.tokyo-skytree.jp/about/spec/) |  |
+| fresh-fact-027 | Wie viele Meter hoch ist das Riesenrad London Eye insgesamt? | 135 Meter | [London Eye · History](https://www.londoneye.com/about-us/history/) |  |
+| fresh-fact-028 | Wie viele Meter hoch ist die Space Needle in Seattle ungefähr? | 184,4 Meter | [Space Needle · About](https://www.spaceneedle.com/about/) | 605 Fuß × 0,3048 = 184,404 Meter, auf eine Nachkommastelle gerundet. |
+| fresh-fact-029 | Wie viele Meter hoch ist der Elizabeth Tower mit der Glocke Big Ben ungefähr, auf ganze Meter gerundet? | 96 Meter | [UK Parliament · Big Ben Facts and Figures](https://www.parliament.uk/about/living-heritage/building/palace/big-ben/facts-figures/) | Big Ben ist streng genommen der Name der Glocke. |
+| fresh-fact-030 | Wie viele Meter hoch ist jeder der Petronas Twin Towers ungefähr, auf ganze Meter gerundet? | 452 Meter | [Petronas Twin Towers · Design and Structure](https://www.petronastwintowers.com.my/the-towers/design-structure/) | Die Betreiberseiten nennen 451,8 beziehungsweise 451,9 Meter; beides ergibt gerundet 452. |
+| fresh-fact-031 | Wie viele Kilometer lang ist der gesamte Eurotunnel unter dem Ärmelkanal ungefähr, laut Betreiber? | 50,5 Kilometer | [Getlink · The Channel Tunnel](https://www.getlinkgroup.com/en/our-group/eurotunnel/channel-tunnel/) | Gesamtlänge einschließlich Landabschnitten, nicht nur der Teil unter dem Meer. |
+| fresh-fact-032 | Wie viele Kilometer lang ist der Gotthard-Basistunnel ungefähr? | 57,1 Kilometer | [Schweizer UVEK · NRLA](https://www.uvek.admin.ch/en/nrla) |  |
+| fresh-fact-033 | Wie viele Meter lang ist ein Airbus A380 ungefähr? | 72,7 Meter | [Airbus · A380 Facts and Figures](https://www.airbus.com/sites/g/files/jlcbta136/files/2025-01/airbus-a380-facts-and-figures-february-2022.pdf) |  |
+| fresh-fact-034 | Wie viele Meter beträgt die Flügelspannweite eines Airbus A380 ungefähr? | 79,8 Meter | [Airbus · A380 Facts and Figures](https://www.airbus.com/sites/g/files/jlcbta136/files/2025-01/airbus-a380-facts-and-figures-february-2022.pdf) |  |
+| fresh-fact-035 | Für wie viele Passagiere ist ein Airbus A380 in der maximalen Sitzkonfiguration zugelassen? | 853 Passagiere | [Airbus · A380 Facts and Figures](https://www.airbus.com/sites/g/files/jlcbta136/files/2025-01/airbus-a380-facts-and-figures-february-2022.pdf) | Zugelassene Obergrenze; übliche Airline-Konfigurationen haben deutlich weniger Sitze. |
+| fresh-fact-036 | Wie viele Treppenstufen führen am Eiffelturm vom Boden bis zur Spitze, laut offizieller Website? | 1.665 Stufen | [Eiffelturm · Aufstieg zu Fuß](https://www.toureiffel.paris/fr/faq/sur-place/comment-monter-pied-la-tour-eiffel) | Die Treppe bis zur Spitze ist nicht vollständig für Besucher geöffnet. |
+| fresh-fact-037 | Wie viele Herzen hat ein Oktopus? | 3 Herzen | [Marine Biological Laboratory · California Two-Spot Octopus](https://www.mbl.edu/research/research-organisms/california-two-spot-octopus) |  |
+| fresh-fact-038 | Wie viele Arme hat ein Oktopus normalerweise? | 8 Arme | [Marine Biological Laboratory · California Two-Spot Octopus](https://www.mbl.edu/research/research-organisms/california-two-spot-octopus) |  |
+| fresh-fact-039 | Bis zu wie viele Zentimeter Stehhöhe erreichen Kaiserpinguine laut Aquarium of the Pacific ungefähr? | 120 Zentimeter | [Aquarium of the Pacific · Emperor Penguin](https://www.aquariumofpacific.org/onlinelearningcenter/species/emperor_penguin) | Die Quelle unterscheidet 90–120 cm Stehhöhe von 110–130 cm Schnabel-bis-Schwanz-Länge. |
+| fresh-fact-040 | Bis zu wie viele Kilogramm wiegen Kaiserpinguine laut Aquarium of the Pacific ungefähr? | 45 Kilogramm | [Aquarium of the Pacific · Emperor Penguin](https://www.aquariumofpacific.org/onlinelearningcenter/species/emperor_penguin) | Genannter Bereich 22–45 kg; das Gewicht schwankt saisonal. |
+| fresh-fact-041 | Wie viele Gramm wiegt ein Eisbärenjunges bei der Geburt ungefähr, laut San Diego Zoo? | 500 Gramm | [San Diego Zoo · Polar Bear](https://animals.sandiegozoo.org/animals/polar-bear) | Die Quelle nennt etwas mehr als ein Pfund beziehungsweise etwa 0,5 kg; hier in Gramm. |
+| fresh-fact-042 | Wie viele Zentimeter Schulterhöhe haben Eisbären ungefähr, laut San Diego Zoo? | 170 Zentimeter | [San Diego Zoo · Polar Bear](https://animals.sandiegozoo.org/animals/polar-bear) |  |
+| fresh-fact-043 | Wie viele Gramm wiegt ein Löwenjunges bei der Geburt ungefähr, laut San Diego Zoo? | 1.400 Gramm | [San Diego Zoo · Lion](https://animals.sandiegozoo.org/animals/lion) | Quellenangabe 1,4 kg, in Gramm umgerechnet. |
+| fresh-fact-044 | Über wie viele Kilometer Entfernung kann man das Brüllen eines Löwen laut San Diego Zoo ungefähr noch hören? | 4,8 Kilometer | [San Diego Zoo · Lion](https://animals.sandiegozoo.org/animals/lion) | Reichweite hängt von den Bedingungen ab; hier gilt die Angabe des Zoos. |
+| fresh-fact-045 | Wie viele Zentimeter lang war der längste verifizierte Komodowaran laut San Diego Zoo? | 313 Zentimeter | [San Diego Zoo · Komodo Dragon](https://animals.sandiegozoo.org/animals/komodo-dragon) |  |
+| fresh-fact-046 | Wie viele Kilogramm wog der schwerste verifizierte Komodowaran laut San Diego Zoo? | 166 Kilogramm | [San Diego Zoo · Komodo Dragon](https://animals.sandiegozoo.org/animals/komodo-dragon) |  |
+| fresh-fact-047 | Wie viele Zentimeter beträgt die durchschnittliche Körperhöhe männlicher Orang-Utans laut San Diego Zoo ungefähr? | 136 Zentimeter | [San Diego Zoo · Orangutan](https://animals.sandiegozoo.org/animals/orangutan) |  |
+| fresh-fact-048 | Wie viele Zentimeter beträgt die durchschnittliche Körperhöhe weiblicher Orang-Utans laut San Diego Zoo ungefähr? | 114 Zentimeter | [San Diego Zoo · Orangutan](https://animals.sandiegozoo.org/animals/orangutan) |  |
+| fresh-fact-049 | Wie viele Meter hoch ist der Mammutbaum General Sherman ungefähr? | 83,8 Meter | [National Park Service · General Sherman Tree](https://www.nps.gov/seki/learn/nature/sherman.htm) |  |
+| fresh-fact-050 | Wie viele Meter Stammumfang hat General Sherman am Boden ungefähr, auf ganze Meter gerundet? | 31 Meter | [National Park Service · General Sherman Tree](https://www.nps.gov/seki/learn/nature/sherman.htm) | Grob gerundet; Umfang ist nicht der Stammdurchmesser. |
+| fresh-fact-051 | Wie viele Kubikmeter Stammvolumen hat General Sherman ungefähr, auf ganze Kubikmeter gerundet? | 1.487 Kubikmeter | [National Park Service · General Sherman Tree](https://www.nps.gov/seki/learn/nature/sherman.htm) | NPS-Angabe 1.486,6 m³; nicht das gesamte Holz einschließlich aller Äste. |
+| fresh-fact-052 | Wie viele Meter hoch war Alex Babichs im September 2025 vermessene Rekord-Sonnenblume? | 10,9 Meter | [Guinness World Records · Tallest Sunflower, September 2025](https://www.guinnessworldrecords.com/news/2025/9/tallest-sunflower-as-high-as-a-three-storey-house-topples-decade-old-record) | Guinness-Rekord vom 3. September 2025; eine feste historische Messung. |
+| fresh-fact-053 | Bis zu wie viele Zentimeter kann Bambus laut Guinness an einem Tag wachsen? | 91 Zentimeter | [Guinness World Records · Fastest Growing Plant](https://www.guinnessworldrecords.com/world-records/fastest-growing-plant) | Rekordangabe für bestimmte Bambusarten, kein typischer täglicher Durchschnitt. |
+| fresh-fact-054 | Bis zu wie viele Jahre alt kann ein Saguaro-Kaktus laut Arizona-Sonora Desert Museum ungefähr werden? | 200 Jahre | [Arizona-Sonora Desert Museum · Saguaro Cactus](https://desertmuseum.org/kids/facts/?animal=Saguaro+Cactus) |  |
+| fresh-fact-055 | Wie viele Meter entsprechen den 50 Fuß, die das Arizona-Sonora Desert Museum als mögliche Saguaro-Höhe nennt, ungefähr? | 15,24 Meter | [Arizona-Sonora Desert Museum · Saguaro Cactus](https://desertmuseum.org/kids/facts/?animal=Saguaro+Cactus) | 50 × 0,3048 = 15,24 Meter; keine Behauptung über einen weltweiten Höhenrekord. |
+| fresh-fact-056 | Wie viele Kaffeebohnen enthält eine normale Arabica-Kaffeefrucht meistens? | 2 Bohnen | [Kew · Arabica Coffee](https://www.kew.org/plants/arabica-coffee) | Ausnahmen sind etwa einbohnige Perlbohnen-Früchte. |
+| fresh-fact-057 | Wie viele Stunden blüht eine einzelne Blüte der Gewürzvanille laut Kew ungefähr? | 24 Stunden | [Kew · Indonesia: Hidden Treasures](https://www.kew.org/read-and-watch/indonesia-hidden-treasures) |  |
+| fresh-fact-058 | Wie viele Zentimeter Durchmesser hatte die im Januar 2020 entdeckte, von Guinness beschriebene Rafflesia-Rekordblüte? | 111 Zentimeter | [Guinness World Records · Largest Single Flower](https://www.guinnessworldrecords.com/world-records/66511-largest-single-flower) |  |
+| fresh-fact-059 | Wie viele große Blütenblätter hat eine Rafflesia-Blüte normalerweise? | 5 Blütenblätter | [Guinness World Records · Largest Single Flower](https://www.guinnessworldrecords.com/world-records/66511-largest-single-flower) |  |
+| fresh-fact-060 | Wie viele Meter hoch war der von Guinness verzeichnete Titanwurz-Blütenstand vom Juni 2010 in Gilford? | 3,1 Meter | [Guinness World Records · Largest Single Flower](https://www.guinnessworldrecords.com/world-records/66511-largest-single-flower) | Ein Blütenstand aus vielen Einzelblüten, keine einzelne Blüte. |
+| fresh-fact-061 | Wie viele Felder hat ein klassisches Monopoly-Spielbrett insgesamt? | 40 Felder | [Monopoly Land · Classic UK Board](https://www.monopolyland.com/monopoly-uk-quiz-questions/) | Standardbrett; Sonderausgaben wie Junior können abweichen. |
+| fresh-fact-062 | Mit wie vielen Würfeln spielt man klassisches Yahtzee? | 5 Würfel | [Hasbro · Yahtzee Instructions](https://instructions.hasbro.com/en-us/instruction/yahtzee) |  |
+| fresh-fact-063 | Wie viele Plätze für Spielsteine hat das klassische Vier-gewinnt-Gitter insgesamt? | 42 Plätze | [Hasbro · Connect Four Rules](https://www.hasbro.com/common/instruct/ConnectFour.pdf) | Sieben Spalten × sechs Reihen. |
+| fresh-fact-064 | Wie viele Steine enthält ein vollständiges Doppel-Sechs-Dominospiel? | 28 Steine | [Duke Games · Double Six Domino Tiles](https://www.dukegames.com.tw/en/product-672032/Double-Six-Red-Domino-Tiles-DMST06S04.html) | Jede ungeordnete Kombination von null bis sechs genau einmal. |
+| fresh-fact-065 | Wie viele von außen sichtbare kleine Bauteile hat ein gewöhnlicher 3×3-Zauberwürfel insgesamt? | 26 Bauteile | [Rubik’s · 3×3 Solve Guide](https://rubiks.com/solve-guide) | Acht Ecken, zwölf Kanten und sechs Mittelstücke; der innere Mechanismus zählt nicht. |
+| fresh-fact-066 | Wie viele einzelne Farbflächen hat ein gewöhnlicher 3×3-Zauberwürfel insgesamt auf seiner Außenseite? | 54 Farbflächen | [Rubik’s · 3×3 Solve Guide](https://rubiks.com/solve-guide) | Sechs Seiten × neun Farbflächen; nicht die Anzahl der Bauteile. |
+| fresh-fact-067 | Wie viele Pins stehen beim klassischen Bowling zu Beginn eines vollständigen Aufbaus? | 10 Pins | [International Bowling Federation · Universal Playing Rules](https://bowling.sport/universal-playing-rules-chapter-2/) | Tenpin-Bowling, nicht Kegeln. |
+| fresh-fact-068 | Wie viele Meter hoch hängt die Netzoberkante im Hallenvolleyball der Männer? | 2,43 Meter | [FIVB · Official Volleyball Rules 2025–2028](https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf) |  |
+| fresh-fact-069 | Wie viele Meter lang ist eine Bahn beim olympischen Schwimmen? | 50 Meter | [World Aquatics · Swimming Pool Certificate Guide](https://www.worldaquatics.com/sites/default/files/fina_swimming_pool_certificate_guide_february_2020_1.pdf) | Langbahn; die Kurzbahn ist 25 Meter lang. |
+| fresh-fact-070 | Wie viele Meter lang ist die Pitch zwischen den Bowling Creases beim Erwachsenen-Cricket ungefähr? | 20,12 Meter | [MCC · Law 6: The Pitch](https://www.lords.org/mcc/the-laws-of-cricket/the-pitch) | 22 Yards, nach den MCC-Regeln als 20,12 Meter angegeben. |
+| fresh-fact-071 | Wie viele Punkte zählt das innere Bullseye beim gewöhnlichen Steeldart? | 50 Punkte | [Darts Corner · Rules of Darts](https://www.dartscorner.co.uk/blogs/how-to/the-rules-of-darts-explained) | Der äußere Bull-Ring zählt 25 Punkte. |
+| fresh-fact-072 | Wie viele Tore fielen bei der Männer-Fußball-WM 2014 insgesamt, ohne Elfmeterschießen? | 171 Tore | [FIFA · World Cup 2022 in Numbers](https://publications.fifa.com/en/annual-report-2022/tournaments-and-events/fifa-world-cup-qatar-2022/fifa-world-cup-qatar-2022-in-numbers/) |  |
+| fresh-fact-073 | Wie viele Millionen US-Dollar spielte „Skyfall“ (2012) weltweit im Kino ein, Stand Dezember 2026? | 1.110,187241 Millionen US-Dollar | [Box Office Mojo · Worldwide Lifetime Grosses](https://www.boxofficemojo.com/chart/ww_top_lifetime_gross/) |  |
+| fresh-fact-074 | Wie viele Millionen US-Dollar spielte „Joker“ (2019) weltweit im Kino ein, Stand Dezember 2026? | 1.078,958629 Millionen US-Dollar | [Box Office Mojo · Worldwide Lifetime Grosses](https://www.boxofficemojo.com/chart/ww_top_lifetime_gross/) |  |
+| fresh-fact-075 | Wie viele Millionen US-Dollar spielte „The Dark Knight“ (2008) weltweit im Kino ein, Stand Dezember 2026? | 1.008,480339 Millionen US-Dollar | [Box Office Mojo · Worldwide Lifetime Grosses](https://www.boxofficemojo.com/chart/ww_top_lifetime_gross/) |  |
+| fresh-fact-076 | Wie viele Millionen US-Dollar spielte „Oppenheimer“ (2023) weltweit im Kino ein, Stand Dezember 2026? | 975,811333 Millionen US-Dollar | [Box Office Mojo · Worldwide Lifetime Grosses](https://www.boxofficemojo.com/chart/ww_top_lifetime_gross/) |  |
+| fresh-fact-077 | Wie viele Millionen US-Dollar spielte „Findet Nemo“ (2003) weltweit im Kino ein, Stand Dezember 2026? | 941,63796 Millionen US-Dollar | [Box Office Mojo · Worldwide Lifetime Grosses](https://www.boxofficemojo.com/chart/ww_top_lifetime_gross/) |  |
+| fresh-fact-078 | Wie viele Millionen US-Dollar spielte „Shrek 2“ (2004) weltweit im Kino ein, Stand Dezember 2026? | 932,543145 Millionen US-Dollar | [Box Office Mojo · Worldwide Lifetime Grosses](https://www.boxofficemojo.com/chart/ww_top_lifetime_gross/) |  |
+| fresh-fact-079 | Wie viele Millionen US-Dollar spielte „Der Herr der Ringe: Die Gefährten“ (2001) weltweit im Kino ein, Stand Dezember 2026? | 898,172165 Millionen US-Dollar | [Box Office Mojo · Worldwide Lifetime Grosses](https://www.boxofficemojo.com/chart/ww_top_lifetime_gross/) |  |
+| fresh-fact-080 | Wie viele Millionen US-Dollar spielte „Inception“ (2010) weltweit im Kino ein, Stand Dezember 2026? | 863,656719 Millionen US-Dollar | [Box Office Mojo · Worldwide Lifetime Grosses](https://www.boxofficemojo.com/chart/ww_top_lifetime_gross/) |  |
+| fresh-fact-081 | Wie viele Millionen US-Dollar spielte „Coco“ (2017) weltweit im Kino ein, Stand Dezember 2026? | 830,436267 Millionen US-Dollar | [Box Office Mojo · Worldwide Lifetime Grosses](https://www.boxofficemojo.com/chart/ww_top_lifetime_gross/) |  |
+| fresh-fact-082 | Wie viele Millionen US-Dollar spielte „Harry Potter und der Gefangene von Askaban“ (2004) weltweit im Kino ein, Stand Dezember 2026? | 811,568944 Millionen US-Dollar | [Box Office Mojo · Worldwide Lifetime Grosses](https://www.boxofficemojo.com/chart/ww_top_lifetime_gross/) |  |
+| fresh-fact-083 | Wie viele unterschiedliche Codes umfasst der ursprüngliche 7-Bit-ASCII-Zeichensatz einschließlich Steuerzeichen? | 128 Codes | [ASCII Code · Characters](https://www.ascii-code.com/characters) |  |
+| fresh-fact-084 | Wie viele Gigabyte Nennkapazität hat eine einseitige, einlagige Standard-DVD-R? | 4,7 Gigabyte | [Sony · Recordable DVD Media](https://www.sony.com/electronics/support/home-video-dvd-players-recorders/dvp-fx1/articles/00026739) | Dezimale Herstellerangabe, nicht GiB. |
+| fresh-fact-085 | Wie viele mögliche Punktpositionen hat eine klassische Braille-Zelle? | 6 Punktpositionen | [American Printing House for the Blind · Braille Guidelines](https://sites.aph.org/files/pbf/guidelines.pdf) | Sechs-Punkt-Braille, nicht die Acht-Punkt-Computervariante. |
+| fresh-fact-086 | Wie viele verschiedene nicht leere Punktmuster lassen sich in einer klassischen Sechs-Punkt-Braille-Zelle bilden? | 63 Punktmuster | [American Printing House for the Blind · Braille Guidelines](https://sites.aph.org/files/pbf/guidelines.pdf) | 2 hoch 6 minus das vollständig leere Muster. |
+| fresh-fact-087 | Wie viele Zentimeter misst die kurze Seite eines DIN-A4-Blatts? | 21 Zentimeter | [Adobe · A4 Paper Size Guide](https://www.adobe.com/uk/creativecloud/design/discover/a4-format.html) |  |
+| fresh-fact-088 | Wie viele Zentimeter misst die lange Seite eines DIN-A4-Blatts? | 29,7 Zentimeter | [Adobe · A4 Paper Size Guide](https://www.adobe.com/uk/creativecloud/design/discover/a4-format.html) |  |
+| fresh-fact-089 | Wie viele Symbole enthält Shigetaka Kuritas ursprüngliches Emoji-Set von 1998/99 in der Sammlung des MoMA? | 176 Symbole | [MoMA · Original Emoji Set](https://www.moma.org/interactives/moma_through_time/2010/acquisition-of-and-emoji) |  |
+| fresh-fact-090 | Wie viele Pixel breit war das Raster für jedes Emoji in Shigetaka Kuritas ursprünglichem Set? | 12 Pixel | [MoMA · Original Emoji Set](https://www.moma.org/interactives/moma_through_time/2010/acquisition-of-and-emoji) | 12 × 12 Pixel. |
+| fresh-fact-091 | Wie viele kleine Module stehen bei einem QR-Code der Version 40 nebeneinander, ohne weißen Rand? | 177 Module | [Denso Wave · QR Code Versions](https://www.qrcode.com/en/about/version.html) | 177 × 177 Module; der weiße Ruhebereich gehört nicht dazu. |
+| fresh-fact-092 | Wie viele Blätter Druckerpapier enthält ein übliches Ries? | 500 Blätter | [HP · Print Media Guide](https://kaas.hpcloud.hp.com/pdf-public/pdf_380033_en-US-1.pdf) |  |
+| fresh-fact-093 | Wie viele Zentimeter hoch ist das Originalgemälde der Mona Lisa ohne Rahmen? | 77 Zentimeter | [Louvre · Mona Lisa, Maße des Originals](https://boutique.louvre.fr/en/product/11619-clear-file-vinci-collection-mona-lisa-cyma.html) |  |
+| fresh-fact-094 | Wie viele Zentimeter breit ist das Originalgemälde der Mona Lisa ohne Rahmen? | 53 Zentimeter | [Louvre · Mona Lisa, Maße des Originals](https://boutique.louvre.fr/en/product/11619-clear-file-vinci-collection-mona-lisa-cyma.html) |  |
+| fresh-fact-095 | Wie viele Zentimeter hoch ist der heutige Keilrahmen von Picassos „Guernica“ laut Restaurierungsbericht des Reina Sofía? | 349,3 Zentimeter | [Museo Reina Sofía · Guernica: Estudios técnicos](https://guernica.museoreinasofia.es/sites/default/files/archivos/GuernicaRestauracion.pdf) | Maß des heutigen Keilrahmens; der Bericht unterscheidet ihn vom ursprünglichen Rahmen. |
+| fresh-fact-096 | Wie viele Zentimeter breit ist der heutige Keilrahmen von Picassos „Guernica“ laut Restaurierungsbericht des Reina Sofía? | 776,6 Zentimeter | [Museo Reina Sofía · Guernica: Estudios técnicos](https://guernica.museoreinasofia.es/sites/default/files/archivos/GuernicaRestauracion.pdf) |  |
+| fresh-fact-097 | Wie viele Zentimeter hoch ist Michelangelos David einschließlich des mitgemeißelten Sockels? | 517 Zentimeter | [Galleria dell’Accademia · Michelangelo’s David](https://www.galleriaaccademiafirenze.it/en/artworks/david-michelangelo/) |  |
+| fresh-fact-098 | Wie viele Zentimeter hoch ist van Goghs Gemälde „Sternennacht“ ohne Rahmen? | 73,7 Zentimeter | [MoMA · The Starry Night](https://www.moma.org/momaorg/shared/flattened_pages/moma_learning/vincent-van-gogh-the-starry-night-1889/) |  |
+| fresh-fact-099 | Wie viele Zentimeter breit ist van Goghs Gemälde „Sternennacht“ ohne Rahmen? | 92,1 Zentimeter | [MoMA · The Starry Night](https://www.moma.org/momaorg/shared/flattened_pages/moma_learning/vincent-van-gogh-the-starry-night-1889/) |  |
+| fresh-fact-100 | Wie viele Zentimeter hoch ist die Venus von Milo laut Louvre? | 202 Zentimeter | [Louvre · Venus de Milo, Maße des Originals](https://boutique.louvre.fr/en/product/31681-print-venus-de-milo.html) |  |
+
 ## Quellenhinweise
 
+- **fresh-planets**: [NASA · Planetary Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/) · geprüft 2026-12-28. Tabellenstand 13.11.2026; äquatoriale Durchmesser und Länge des Sonnentags.
+- **fresh-sun**: [NASA · Sun Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html) · geprüft 2026-12-28.
+- **fresh-moon**: [NASA · Moon Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html) · geprüft 2026-12-28.
+- **fresh-neptune**: [NASA · Neptune Facts](https://science.nasa.gov/neptune/neptune-facts/) · geprüft 2026-12-28.
+- **fresh-light**: [NASA · Cosmic Distances](https://science.nasa.gov/solar-system/cosmic-distances/) · geprüft 2026-12-28.
+- **fresh-earth**: [NASA · Earth Facts](https://science.nasa.gov/earth/facts/) · geprüft 2026-12-28.
+- **fresh-summits**: [WorldAtlas · The Seven Summits](https://www.worldatlas.com/articles/the-seven-summits.html) · geprüft 2026-12-28. Verwendet werden ausschließlich die Höhen von Kilimandscharo, Aconcagua und Elbrus.
+- **fresh-reef**: [Great Barrier Reef Marine Park Authority · Service Charter](https://elibrary.gbrmpa.gov.au/jspui/retrieve/a6ff5186-0dbf-4109-86e8-ccc39d09ea8d/Service-Charter-2020-2024.pdf) · geprüft 2026-12-28. Marine Park: 344.400 km² Fläche und 2.300 km Küstenausdehnung.
+- **fresh-ocean**: [NOAA · How deep is the ocean?](https://oceanservice.noaa.gov/facts/oceandepth.html) · geprüft 2026-12-28. Mittlere Tiefe aus der in der Quelle genannten Berechnung von 2010.
+- **fresh-sahara**: [Princeton University Press · The Sahara: An Introduction](https://pup-assets.s3.amazonaws.com/public/onix/images/9780691228891/9780691201627.pdf) · geprüft 2026-12-28. Einleitung: rund 9,2 Millionen Quadratkilometer.
+- **fresh-greenland**: [Nordischer Ministerrat · Facts about Greenland](https://www.norden.org/en/information/facts-about-greenland) · geprüft 2026-12-28.
+- **fresh-canyon**: [National Park Service · Grand Canyon Statistics](https://www.nps.gov/grca/learn/management/statistics.htm) · geprüft 2026-12-28.
+- **fresh-niagara**: [Niagara Parks · Study Guide 2026–27](https://www.niagaraparks.com/wp-content/uploads/2026/11/2026-27_NP_Study-Guide_EN_Digital.pdf) · geprüft 2026-12-28.
+- **fresh-tanganyika**: [FAO · Lake Tanganyika Research](https://www.fao.org/fishery/static/LTR/GEN.HTM) · geprüft 2026-12-28.
+- **fresh-fuji**: [Japan National Tourism Organization · Mount Fuji](https://www.japan.travel/en/fuji-guide/mt-fuji-more-than-a-mountain/) · geprüft 2026-12-28.
+- **fresh-berlin**: [Berlin.de · Berliner Fernsehturm](https://www.berlin.de/ost-west-ost-kulturbahnhoefe/history-walk/artikel.1558558.php) · geprüft 2026-12-28.
+- **fresh-skytree**: [Tokyo Skytree · Specifications](https://www.tokyo-skytree.jp/about/spec/) · geprüft 2026-12-28.
+- **fresh-eye**: [London Eye · History](https://www.londoneye.com/about-us/history/) · geprüft 2026-12-28.
+- **fresh-needle**: [Space Needle · About](https://www.spaceneedle.com/about/) · geprüft 2026-12-28.
+- **fresh-bigben**: [UK Parliament · Big Ben Facts and Figures](https://www.parliament.uk/about/living-heritage/building/palace/big-ben/facts-figures/) · geprüft 2026-12-28.
+- **fresh-petronas**: [Petronas Twin Towers · Design and Structure](https://www.petronastwintowers.com.my/the-towers/design-structure/) · geprüft 2026-12-28.
+- **fresh-channel**: [Getlink · The Channel Tunnel](https://www.getlinkgroup.com/en/our-group/eurotunnel/channel-tunnel/) · geprüft 2026-12-28.
+- **fresh-gotthard**: [Schweizer UVEK · NRLA](https://www.uvek.admin.ch/en/nrla) · geprüft 2026-12-28.
+- **fresh-a380**: [Airbus · A380 Facts and Figures](https://www.airbus.com/sites/g/files/jlcbta136/files/2025-01/airbus-a380-facts-and-figures-february-2022.pdf) · geprüft 2026-12-28. Datenblatt Februar 2022; Länge 72,7 m, Spannweite 79,8 m, maximale Sitzanzahl 853.
+- **fresh-eiffel-steps**: [Eiffelturm · Aufstieg zu Fuß](https://www.toureiffel.paris/fr/faq/sur-place/comment-monter-pied-la-tour-eiffel) · geprüft 2026-12-28.
+- **fresh-octopus**: [Marine Biological Laboratory · California Two-Spot Octopus](https://www.mbl.edu/research/research-organisms/california-two-spot-octopus) · geprüft 2026-12-28.
+- **fresh-penguin**: [Aquarium of the Pacific · Emperor Penguin](https://www.aquariumofpacific.org/onlinelearningcenter/species/emperor_penguin) · geprüft 2026-12-28.
+- **fresh-polar**: [San Diego Zoo · Polar Bear](https://animals.sandiegozoo.org/animals/polar-bear) · geprüft 2026-12-28.
+- **fresh-lion**: [San Diego Zoo · Lion](https://animals.sandiegozoo.org/animals/lion) · geprüft 2026-12-28.
+- **fresh-komodo**: [San Diego Zoo · Komodo Dragon](https://animals.sandiegozoo.org/animals/komodo-dragon) · geprüft 2026-12-28.
+- **fresh-orangutan**: [San Diego Zoo · Orangutan](https://animals.sandiegozoo.org/animals/orangutan) · geprüft 2026-12-28.
+- **fresh-sherman**: [National Park Service · General Sherman Tree](https://www.nps.gov/seki/learn/nature/sherman.htm) · geprüft 2026-12-28. Baumhöhe 83,8 m und Stammvolumen 1.486,6 m³; Umfang am Boden grob auf ganze Meter gerundet.
+- **fresh-sunflower**: [Guinness World Records · Tallest Sunflower, September 2025](https://www.guinnessworldrecords.com/news/2025/9/tallest-sunflower-as-high-as-a-three-storey-house-topples-decade-old-record) · geprüft 2026-12-28.
+- **fresh-bamboo**: [Guinness World Records · Fastest Growing Plant](https://www.guinnessworldrecords.com/world-records/fastest-growing-plant) · geprüft 2026-12-28.
+- **fresh-saguaro**: [Arizona-Sonora Desert Museum · Saguaro Cactus](https://desertmuseum.org/kids/facts/?animal=Saguaro+Cactus) · geprüft 2026-12-28.
+- **fresh-coffee**: [Kew · Arabica Coffee](https://www.kew.org/plants/arabica-coffee) · geprüft 2026-12-28.
+- **fresh-vanilla**: [Kew · Indonesia: Hidden Treasures](https://www.kew.org/read-and-watch/indonesia-hidden-treasures) · geprüft 2026-12-28. Abschnitt Gewürzvanille: einzelne Blüten blühen 24 Stunden.
+- **fresh-rafflesia**: [Guinness World Records · Largest Single Flower](https://www.guinnessworldrecords.com/world-records/66511-largest-single-flower) · geprüft 2026-12-28. Rafflesia-Spezimen Januar 2020 und Titanwurz-Blütenstand Juni 2010; Einzelblüte und Blütenstand werden unterschieden.
+- **fresh-monopoly**: [Monopoly Land · Classic UK Board](https://www.monopolyland.com/monopoly-uk-quiz-questions/) · geprüft 2026-12-28. Standardbrett mit 40 Feldern, Frage 10.
+- **fresh-yahtzee**: [Hasbro · Yahtzee Instructions](https://instructions.hasbro.com/en-us/instruction/yahtzee) · geprüft 2026-12-28.
+- **fresh-connect**: [Hasbro · Connect Four Rules](https://www.hasbro.com/common/instruct/ConnectFour.pdf) · geprüft 2026-12-28. Sieben Spalten und sechs Reihen im abgebildeten Standardgitter.
+- **fresh-domino**: [Duke Games · Double Six Domino Tiles](https://www.dukegames.com.tw/en/product-672032/Double-Six-Red-Domino-Tiles-DMST06S04.html) · geprüft 2026-12-28.
+- **fresh-cube**: [Rubik’s · 3×3 Solve Guide](https://rubiks.com/solve-guide) · geprüft 2026-12-28. Aus der 3×3-Geometrie: 6 Mittelstücke + 12 Kanten + 8 Ecken = 26 Bauteile; 6 × 9 = 54 Farbflächen.
+- **fresh-bowling**: [International Bowling Federation · Universal Playing Rules](https://bowling.sport/universal-playing-rules-chapter-2/) · geprüft 2026-12-28.
+- **fresh-volleyball**: [FIVB · Official Volleyball Rules 2025–2028](https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf) · geprüft 2026-12-28. Regel 2.1.1.
+- **fresh-swimming**: [World Aquatics · Swimming Pool Certificate Guide](https://www.worldaquatics.com/sites/default/files/fina_swimming_pool_certificate_guide_february_2020_1.pdf) · geprüft 2026-12-28.
+- **fresh-cricket**: [MCC · Law 6: The Pitch](https://www.lords.org/mcc/the-laws-of-cricket/the-pitch) · geprüft 2026-12-28.
+- **fresh-darts**: [Darts Corner · Rules of Darts](https://www.dartscorner.co.uk/blogs/how-to/the-rules-of-darts-explained) · geprüft 2026-12-28.
+- **fresh-fifa**: [FIFA · World Cup 2022 in Numbers](https://publications.fifa.com/en/annual-report-2022/tournaments-and-events/fifa-world-cup-qatar-2022/fifa-world-cup-qatar-2022-in-numbers/) · geprüft 2026-12-28. Rückblick nennt 171 Tore für die Turniere 1998 und 2014.
+- **fresh-box-office**: [Box Office Mojo · Worldwide Lifetime Grosses](https://www.boxofficemojo.com/chart/ww_top_lifetime_gross/) · geprüft 2026-12-28. Abruf 28.12.2026, Tabellenstand 27.12.2026 PST. Weltweite Kinoeinnahmen einschließlich Wiederaufführungen, nominal, ohne Inflationsbereinigung. Anzeige auf zwei Nachkommastellen in Millionen US-Dollar gerundet.
+- **fresh-ascii**: [ASCII Code · Characters](https://www.ascii-code.com/characters) · geprüft 2026-12-28.
+- **fresh-dvd**: [Sony · Recordable DVD Media](https://www.sony.com/electronics/support/home-video-dvd-players-recorders/dvp-fx1/articles/00026739) · geprüft 2026-12-28.
+- **fresh-braille**: [American Printing House for the Blind · Braille Guidelines](https://sites.aph.org/files/pbf/guidelines.pdf) · geprüft 2026-12-28.
+- **fresh-a4**: [Adobe · A4 Paper Size Guide](https://www.adobe.com/uk/creativecloud/design/discover/a4-format.html) · geprüft 2026-12-28.
+- **fresh-emoji**: [MoMA · Original Emoji Set](https://www.moma.org/interactives/moma_through_time/2010/acquisition-of-and-emoji) · geprüft 2026-12-28.
+- **fresh-qr**: [Denso Wave · QR Code Versions](https://www.qrcode.com/en/about/version.html) · geprüft 2026-12-28.
+- **fresh-ream**: [HP · Print Media Guide](https://kaas.hpcloud.hp.com/pdf-public/pdf_380033_en-US-1.pdf) · geprüft 2026-12-28. Glossareintrag ream.
+- **fresh-mona**: [Louvre · Mona Lisa, Maße des Originals](https://boutique.louvre.fr/en/product/11619-clear-file-vinci-collection-mona-lisa-cyma.html) · geprüft 2026-12-28. Verwendet werden die Werkmaße im Beschreibungstext, nicht die Produktmaße der Mappe.
+- **fresh-guernica**: [Museo Reina Sofía · Guernica: Estudios técnicos](https://guernica.museoreinasofia.es/sites/default/files/archivos/GuernicaRestauracion.pdf) · geprüft 2026-12-28. Abschnitt 3.1, PDF-Seite 23: heutiger Keilrahmen 349,30 × 776,6 cm.
+- **fresh-david**: [Galleria dell’Accademia · Michelangelo’s David](https://www.galleriaaccademiafirenze.it/en/artworks/david-michelangelo/) · geprüft 2026-12-28.
+- **fresh-starry**: [MoMA · The Starry Night](https://www.moma.org/momaorg/shared/flattened_pages/moma_learning/vincent-van-gogh-the-starry-night-1889/) · geprüft 2026-12-28.
+- **fresh-venus**: [Louvre · Venus de Milo, Maße des Originals](https://boutique.louvre.fr/en/product/31681-print-venus-de-milo.html) · geprüft 2026-12-28. Originalskulptur 202 cm hoch; nicht das angebotene Druckformat.
 - **nasa-planets**: [NASA · Planetary Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/) · geprüft 2026-12-27. Tabellenstand 13.11.2026. Durchmesser am Äquator; Zeiten in Erdtagen bzw. Erdstunden.
 - **nasa-moon**: [NASA · Moon Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html) · geprüft 2026-12-27.
 - **box-office**: [Box Office Mojo · Worldwide Lifetime Grosses](https://www.boxofficemojo.com/chart/ww_top_lifetime_gross/) · geprüft 2026-12-27. Datenabruf 27.12.2026. Weltweite Kinoeinnahmen einschließlich Wiederaufführungen, nominal, ohne Inflationsbereinigung. Anzeige in Millionen US-Dollar, auf zwei Nachkommastellen gerundet.
